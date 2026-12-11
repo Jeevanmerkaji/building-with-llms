@@ -23,7 +23,7 @@ Each module folder contains:
 **Beginner**
 - [x] 01 Introduction & Setup
 - [x] 02 Core Workflow
-- [ ] 03 Files & Editing
+- [x] 03 Files & Editing
 - [ ] 04 Git & Bash Integration
 
 **Intermediate**
@@ -64,4 +64,4 @@ Each module folder contains:
 
 ## Current module
 
-👉 Start here: [01-claude-code/01-beginner/03-files-and-editing](01-claude-code/01-beginner/03-files-and-editing/NOTES.md)
+👉 Start here: [01-claude-code/01-beginner/04-git-and-bash-integration](01-claude-code/01-beginner/04-git-and-bash-integration/NOTES.md)
