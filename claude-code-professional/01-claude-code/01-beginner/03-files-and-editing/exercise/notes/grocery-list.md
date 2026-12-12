@@ -9,3 +9,6 @@
 - Chicken
 - Coffee powder
 - Beans
+- Paprika
+- Croissant
+- Curd

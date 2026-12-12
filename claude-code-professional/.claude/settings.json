@@ -7,5 +7,15 @@
       "Bash(rm *)",
       "Bash(rm -rf *)"
     ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          { "type": "command", "command": ".claude/hooks/log-edit.sh" }
+        ]
+      }
+    ]
   }
 }

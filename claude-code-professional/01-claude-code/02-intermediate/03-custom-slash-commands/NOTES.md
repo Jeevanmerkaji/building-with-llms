@@ -3,11 +3,16 @@
 A heads-up before the content: two separate lookups for this module gave me
 conflicting/uncertain answers about whether Claude Code's newer "Skills"
 feature has fully replaced the older command-file mechanism described
-below. Rather than guess, I'm teaching the long-standing, well-documented
-mechanism — and the exercise is designed so **you verify it yourself by
-actually typing the command**, instead of either of us trusting a docs
-lookup blindly. That's the same lesson from the settings.json mix-up: test,
-don't assume.
+below. Rather than guess, I taught the long-standing, well-documented
+mechanism and had the exercise verify it live.
+
+**Confirmed result:** after creating `.claude/commands/standup.md` and
+running `/standup` for real, the system reported it back as an available
+**Skill**, not as a separately-tracked slash command. That's a live,
+tested confirmation (for this setup) that commands and Skills share the
+same underlying mechanism now — supporting the "fully unified" answer over
+the "legacy but separate" one. Good example of resolving a docs conflict
+with one real test instead of more guessing.
 
 ## What a custom slash command is
 
