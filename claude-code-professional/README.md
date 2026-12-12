@@ -29,7 +29,7 @@ Each module folder contains:
 **Intermediate**
 - [x] 01 CLAUDE.md & Memory
 - [x] 02 Settings & Permissions
-- [ ] 03 Custom Slash Commands
+- [x] 03 Custom Slash Commands
 - [ ] 04 Hooks
 - [ ] 05 MCP Servers
 
@@ -64,4 +64,4 @@ Each module folder contains:
 
 ## Current module
 
-👉 Start here: [01-claude-code/02-intermediate/02-settings-and-permissions](01-claude-code/02-intermediate/02-settings-and-permissions/NOTES.md)
+👉 Start here: [01-claude-code/02-intermediate/03-custom-slash-commands](01-claude-code/02-intermediate/03-custom-slash-commands/NOTES.md)
