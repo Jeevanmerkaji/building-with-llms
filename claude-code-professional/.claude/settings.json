@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status)"
+    ],
+    "deny": [
+      "Bash(rm *)",
+      "Bash(rm -rf *)"
+    ]
+  }
+}

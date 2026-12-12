@@ -24,11 +24,11 @@ Each module folder contains:
 - [x] 01 Introduction & Setup
 - [x] 02 Core Workflow
 - [x] 03 Files & Editing
-- [ ] 04 Git & Bash Integration
+- [x] 04 Git & Bash Integration
 
 **Intermediate**
-- [ ] 01 CLAUDE.md & Memory
-- [ ] 02 Settings & Permissions
+- [x] 01 CLAUDE.md & Memory
+- [x] 02 Settings & Permissions
 - [ ] 03 Custom Slash Commands
 - [ ] 04 Hooks
 - [ ] 05 MCP Servers
@@ -64,4 +64,4 @@ Each module folder contains:
 
 ## Current module
 
-👉 Start here: [01-claude-code/01-beginner/04-git-and-bash-integration](01-claude-code/01-beginner/04-git-and-bash-integration/NOTES.md)
+👉 Start here: [01-claude-code/02-intermediate/02-settings-and-permissions](01-claude-code/02-intermediate/02-settings-and-permissions/NOTES.md)
